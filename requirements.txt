@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+streamlit
+python-multipart
+langgraph
+langchain
+langchain-core
+langchain-groq
+pandas
+numpy
+pydantic
+sqlalchemy
+plotly
+python-dotenv
+openpyxl
+pytest
+httpx
